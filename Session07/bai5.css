@@ -1,0 +1,72 @@
+body {
+    font-family: cursive;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px;
+    width: 300px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.header h1 {
+    color: #00bcd4;
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.hot-tag {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50%;
+    font-size: 0.8em;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    transform: rotate(15deg);
+}
+
+.details p {
+    margin: 10px 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.details p:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.price {
+    color: #4caf50;
+    font-weight: bold;
+}
+
+.book-button {
+    background-color: #00bcd4;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100%;
+    font-family: cursive;
+    font-size: 1em;
+    cursor: pointer;
+    margin-top: 15px;
+}

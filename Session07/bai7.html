@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biểu Mẫu Feedback</title>
+    <link rel="stylesheet" href="./bai7.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Biểu Mẫu Feedback Phòng Khám Nha Khoa</h1>
+        <form action="#" method="POST">
+            <label for="name">Họ và tên</label>
+            <input type="text" id="name" name="name" placeholder="Nhập họ tên">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com">
+
+            <label for="service">Dịch vụ đã sử dụng</label>
+            <select id="service" name="service">
+                <option value="kham-rang-tong-quat">Khám răng tổng quát</option>
+                <option value="tay-trang-rang">Tẩy trắng răng</option>
+                <option value="nieng-rang">Niềng răng</option>
+            </select>
+
+            <label for="satisfaction">Mức độ hài lòng</label>
+            <select id="satisfaction" name="satisfaction">
+                <option value="rat-hai-long">Rất hài lòng</option>
+                <option value="hai-long">Hài lòng</option>
+                <option value="binh-thuong">Bình thường</option>
+                <option value="khong-hai-long">Không hài lòng</option>
+            </select>
+
+            <label for="feedback">Nội dung phản hồi</label>
+            <textarea id="feedback" name="feedback" rows="4" placeholder="Hãy cho chúng tôi biết cảm nhận của bạn..."></textarea>
+
+            <button type="submit">Gửi feedback</button>
+        </form>
+    </div>
+</body>
+</html>
